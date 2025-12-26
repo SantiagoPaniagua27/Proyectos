@@ -1,0 +1,24 @@
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.header ul {
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+  list-style: none;
+}
+
+.header ul li a {
+  color: black;
+  text-decoration: none;
+}
+
+.header ul li :hover {
+  color: blue;
+  font-size: large;
+  text-decoration: underline;
+}
